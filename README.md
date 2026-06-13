@@ -32,26 +32,22 @@ haiku-postは、俳句投稿サービスです。
 <table>
   <tr>
     <td>言語</td>
-    <td>TypeScript 5.2.2</td>
+    <td>TypeScript</td>
+  </tr>
+  <tr>
+    <td>フロントエンド</td>
+    <td>React / Vite / React Router / Material UI</td>
+  </tr>
+  <tr>
+    <td>バックエンド・API</td>
+    <td>PostgreSQL（Neon：クラウドDB）/ Hasura（GraphQL API）</td>
+  </tr>
+  <tr>
+    <td>インフラ・サービス</td>
+    <td>Firebase（認証 & ストレージ）</td>
   </tr>
    <tr>
-    <td>データベース</td>
-    <td>PostgreSQL 15.7</td>
-  </tr>
-  <tr>
-    <td>開発サーバ</td>
-    <td>Vite 5.2.0</td>
-  </tr>
-  <tr>
-    <td>フレームワーク</td>
-    <td>Material UI 5.15.19</td>
-  </tr>
-  <tr>
-    <td>サービス</td>
-    <td>Firebase, Hasura</td>
-  </tr>
-   <tr>
-    <td>主なライブラリ</td>
-    <td>Apollo Client 3.10.4, GraphQL 16.8.1</td>
+    <td>状態管理・ツール</td>
+    <td>Apollo Client / GraphQL Code Generator</td>
   </tr>
 </table>
